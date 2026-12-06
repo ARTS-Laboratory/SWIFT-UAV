@@ -42,7 +42,7 @@ Cite as:
 @Misc{ARTSLabSwiftUavScientific,     
   author = {{ARTS-L}ab},  
   howpublished = {GitHub},    
-  title  = {SWIFT-UAV: Scientific Workhorse for In-flight Field Tests – UAV},    
+  title  = {{SWIFT-UAV}: Scientific Workhorse for In-flight Field Tests – {UAV}},    
   groups = {{ARTS-L}ab},    
   url    = {https://github.com/ARTS-Laboratory/SWIFT-UAV},   
   note        = {Accessed: Month dd, yyyy},   
