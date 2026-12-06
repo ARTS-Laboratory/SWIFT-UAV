@@ -1,3 +1,7 @@
+<img align="right" src="media/SWIFT-icon.png" alt="DOVE logo" width="180"/>
+
+<h1>Scientific Workhorse for In-flight Field Tests – UAV (SWIFT-UAV)<br><br></h1>
+
 # Scientific Workhorse for In-flight Field Tests – UAV (SWIFT-UAV)
 Repository for the open-source SWIFT-UAV being developed at the University of South Carolina. 
 
