@@ -1,6 +1,10 @@
-# Scientific Workhorse for In-flight Field Tests – UAV (SWIFT-UAV)
+<img align="right" src="media/SWIFT-icon.png" alt="DOVE logo" width="180"/>
+
+<h1>Scientific Workhorse for In-flight Field Tests – UAV (SWIFT-UAV)<br><br></h1>
 
 Repository for the open-source SWIFT-UAV being developed at the University of South Carolina. 
+
+
 
 <p align="center">
 <img src="media/2026-Spring.jpg" alt="drawing" width="800"/>
@@ -35,7 +39,7 @@ Cite as:
 @Misc{ARTSLabSwiftUavScientific,     
   author = {{ARTS-L}ab},  
   howpublished = {GitHub},    
-  title  = {SWIFT-UAV: Scientific Workhorse for In-flight Field Tests – UAV},    
+  title  = {{SWIFT-UAV}: Scientific Workhorse for In-flight Field Tests – {UAV}},    
   groups = {{ARTS-L}ab},    
   url    = {https://github.com/ARTS-Laboratory/SWIFT-UAV},   
   note        = {Accessed: Month dd, yyyy},   
